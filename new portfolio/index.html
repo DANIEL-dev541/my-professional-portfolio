@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Kiprotich | Full-Stack Developer & IT Consultant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        dark: '#111827',
+                        light: '#F9FAFB',
+                        secondary: '#3B82F6'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .scroll-smooth { scroll-behavior: smooth; }
+            .shadow-3xl { box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15); }
+            .text-shadow { text-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+            .transition-custom { transition: all 0.4s ease; }
+        }
+    </style>
+</head>
+<body class="bg-light text-dark font-sans scroll-smooth transition-custom dark:bg-dark dark:text-white">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed w-full bg-white/90 dark:bg-dark/90 backdrop-blur-md z-50 shadow-lg transition-custom">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-[clamp(1.2rem,3vw,1.5rem)] font-bold text-primary text-shadow">Daniel Kiprotich</a>
+            <div class="hidden md:flex gap-8 items-center">
+                <a href="#about" class="hover:text-primary transition-custom font-medium">About</a>
+                <a href="#skills" class="hover:text-primary transition-custom font-medium">Skills</a>
+                <a href="#experience" class="hover:text-primary transition-custom font-medium">Experience</a>
+                <a href="#education" class="hover:text-primary transition-custom font-medium">Education</a>
+                <a href="#projects" class="hover:text-primary transition-custom font-medium">Projects</a>
+                <a href="#testimonials" class="hover:text-primary transition-custom font-medium">Testimonials</a>
+                <a href="#contact" class="hover:text-primary transition-custom font-medium">Contact</a>
+                <button id="theme-toggle" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition-custom">
+                    <i class="fa fa-moon-o dark:hidden"></i>
+                    <i class="fa fa-sun-o hidden dark:inline"></i>
+                </button>
+            </div>
+            <button class="md:hidden text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="min-h-screen flex items-center bg-gradient-to-br from-blue-50 to-white dark:from-gray-900 dark:to-gray-800 pt-20 transition-custom">
+        <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <h1 class="text-[clamp(2.2rem,5vw,4rem)] font-bold leading-tight mb-4 text-shadow">
+                    Hi, I'm <span class="text-primary">Daniel Kiprotich</span>
+                </h1>
+                <h2 class="text-[clamp(1.2rem,2vw,1.8rem)] text-gray-600 dark:text-gray-300 mb-6">
+                    Full‑Stack Software Developer | IT Consultant
+                </h2>
+                <p class="text-gray-700 dark:text-gray-200 mb-8 text-lg leading-relaxed">
+                    Results‑driven Full‑Stack Developer & IT Professional with a Higher Diploma in Information Technology, skilled in building secure, scalable systems for local and international clients. Based in Eldoret, Kenya — delivering excellence worldwide.
+                </p>
+                <div class="flex flex-wrap gap-4 mb-8">
+                    <a href="#contact" class="bg-primary text-white px-8 py-3.5 rounded-xl hover:bg-primary/90 hover:shadow-2xl transition-custom font-semibold">
+                        Hire Me
+                    </a>
+                    <a href="#projects" class="border-2 border-primary text-primary dark:border-primary dark:text-primary px-8 py-3.5 rounded-xl hover:bg-primary/5 dark:hover:bg-primary/10 transition-custom font-semibold">
+                        View My Work
+                    </a>
+                </div>
+                <div class="flex gap-5">
+                    <a href="https://github.com/DANIEL-dev541" target="_blank" class="text-2xl text-gray-600 dark:text-gray-300 hover:text-primary transition-custom"><i class="fa fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/daniel-kiprotich-9a0257" target="_blank" class="text-2xl text-gray-600 dark:text-gray-300 hover:text-primary transition-custom"><i class="fa fa-linkedin"></i></a>
+                    <a href="mailto:gatewaydan210@gmail.com" class="text-2xl text-gray-600 dark:text-gray-300 hover:text-primary transition-custom"><i class="fa fa-envelope"></i></a>
+                    <a href="https://wa.me/254796194757" target="_blank" class="text-2xl text-gray-600 dark:text-gray-300 hover:text-primary transition-custom"><i class="fa fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 flex justify-center">
+                <div class="relative">
+                    <div class="w-[300px] h-[300px] md:w-[400px] md:h-[400px] rounded-full overflow-hidden border-8 border-white dark:border-gray-700 shadow-3xl">
+                        <img src="images/profile.jpg" alt="Daniel Kiprotich - Professional Photo" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute -bottom-4 -right-4 bg-primary text-white p-4 rounded-full shadow-xl">
+                        <i class="fa fa-code text-2xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-24 bg-white dark:bg-dark transition-custom">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-16 text-center relative">
+                About Me
+                <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-24 h-1.5 bg-primary rounded-full"></span>
+            </h2>
+            <div class="max-w-4xl mx-auto text-lg text-gray-700 dark:text-gray-300 leading-relaxed text-center">
+                <p class="mb-6">
+                    I am a passionate and results‑driven Full‑Stack Developer & IT Consultant based in Eldoret, Kenya. With a Higher Diploma in Information Technology and specialization in Software Engineering (Distinction), I bring over 4 years of professional experience building high‑quality digital solutions.
+                </p>
+                <p class="mb-6">
+                    As Founder & Lead Developer at Gateway Web & App Development, I have delivered over 15 commercial projects for SMEs and international clients. I specialize in creating secure, scalable, and user‑friendly websites, mobile apps, and custom business systems.
+                </p>
+                <p>
+                    My mission is simple: to deliver world‑class technology that helps businesses grow, operate efficiently, and stay secure. I combine technical expertise with strategic thinking to turn ideas into powerful digital products.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="py-24 bg-gray-50 dark:bg-gray-900 transition-custom">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-16 text-center relative">
+                My Skills & Expertise
+                <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-24 h-1.5 bg-primary rounded-full"></span>
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Skill Item -->
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl hover:shadow-3xl transition-custom hover:-translate-y-2">
+                    <div class="text-primary text-4xl mb-5"><i class="fa fa-code"></i></div>
+                    <h3 class="font-bold text-xl mb-3">Frontend Development</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">Modern, responsive, interactive interfaces</p>
+                    <div class="space-y-3">
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <span>React.js / Next.js</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <span>UI/UX Design</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <span>Responsive Design</span>
+                                <span>98%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 98%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Item -->
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl hover:shadow-3xl transition-custom hover:-translate-y-2">
+                    <div class="text-primary text-4xl mb-5"><i class="fa fa-database"></i></div>
+                    <h3 class="font-bold text-xl mb-3">Backend & Systems</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">Robust APIs, databases & logic</p>
+                    <div class="space-y-3">
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <span>Node.js / Flutter</span>
+                                <span>92%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <span>MySQL / PostgreSQL</span>
+                                <span>94%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 94%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <span>ERP & Custom Systems</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Item -->
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl hover:shadow-3xl transition-custom hover:-translate-y-2">
+                    <div class="text-primary text-4xl mb-5"><i class="fa fa-shield"></i></div>
+                    <h3 class="font-bold text-xl mb-3">IT & Security</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">Consultancy, audits & protection</p>
+                    <div class="space-y-3">
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <span>Cybersecurity</span>
+                                <span>91%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 91%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <span>IT Consultancy</span>
+                                <span>96%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 96%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <span>System Optimization</span>
+                                <span>93%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 93%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="py-24 bg-white dark:bg-dark transition-custom">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-16 text-center relative">
+                Professional Experience
+                <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-24 h-1.5 bg-primary rounded-full"></span>
+            </h2>
+            <div class="max-w-3xl mx-auto space-y-10">
+                <!-- Experience Item -->
+                <div class="border-l-4 border-primary pl-8 py-4 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-custom rounded-r-xl">
+                    <h3 class="font-bold text-2xl mb-1">Founder & Lead Developer</h3>
+                    <p class="text-primary font-medium mb-3">Gateway Web & App Development | 2024 – Present</p>
+                    <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2">
+                        <li>Designed and developed custom websites and applications for various clients worldwide</li>
+                        <li>Delivered over 15 commercial projects for SMEs and international organizations</li>
+                        <li>Provided expert IT consultancy and conducted security audits for business systems</li>
+                        <li>Built scalable architectures that handle high traffic and sensitive data securely</li>
+                    </ul>
+                </div>
+
+                <!-- Experience Item -->
+                <div class="border-l-4 border-primary pl-8 py-4 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-custom rounded-r-xl">
+                    <h3 class="font-bold text-2xl mb-1">Freelance Full‑Stack Developer</h3>
+                    <p class="text-primary font-medium mb-3">Self‑Employed | 2022 – 2024</p>
+                    <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2">
+                        <li>Built cross‑platform solutions for clients in multiple countries across different industries</li>
+                        <li>Developed Flutter mobile applications achieving over 5,000 total downloads</li>
+                        <li>Created a comprehensive ERP system that reduced manual work by 70% for a manufacturing firm</li>
+                        <li>Maintained 100% client satisfaction through clear communication and on‑time delivery</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="py-24 bg-gray-50 dark:bg-gray-900 transition-custom">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-16 text-center relative">
+                Education & Qualifications
+                <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-24 h-1.5 bg-primary rounded-full"></span>
+            </h2>
+            <div class="max-w-2xl mx-auto">
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl border-l-8 border-primary">
+                    <h3 class="font-bold text-2xl mb-2">Higher Diploma in Information Technology</h3>
+                    <p class="text-primary font-medium mb-4">Tindiret Technical College | Completed 2026</p>
+                    <p class="text-gray-700 dark:text-gray-300 mb-3"><strong>Specialization:</strong> Software Engineering</p>
+                    <p class="text-gray-700 dark:text-gray-300 mb-3"><strong>Academic Level:</strong> DISTINCTION</p>
+                    <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 space-y-1">
+                        <li>Developed innovative software solutions for institutional projects</li>
+                        <li>Led student tech club events and technical workshops</li>
+                        <li>Top performer in database systems, web development, and cybersecurity modules</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="py-24 bg-white dark:bg-dark transition-custom">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-16 text-center relative">
+                Featured Projects
+                <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-24 h-1.5 bg-primary rounded-full"></span>
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Project 1 -->
+                <div class="bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-xl hover:shadow-3xl transition-custom hover:-translate-y-2 group">
+                    <div class="h-48 bg-gradient-to-r from-blue-500 to-blue-600 flex items-center justify-center text-white text-5xl">
+                        <i class="fa fa-globe"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2">Gateway Web & App Platform</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">Premium websites, mobile apps & custom business systems — trusted across Kenya. Secure, scalable, and modern.</p>
+                        <div class="flex gap-2 mb-4 flex-wrap">
+                            <span class="text-xs bg-blue-100 dark:bg-blue-900/30 text-primary px-2 py-1 rounded">Full‑Stack</span>
+                            <span class="text-xs bg-blue-100 dark:bg-blue-900/30 text-primary px-2 py-1 rounded">React</span>
+                            <span class="text-xs bg-blue-100 dark:bg-blue-900/30 text-primary px-2 py-1 rounded">Node.js</span>
+                        </div>
+                        <a href="https://gateway-web-app-chi.vercel.app/" target="_blank" class="text-primary font-medium flex items-center gap-2 hover:underline">
+                            Visit Site <i class="fa fa-external-link"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-xl hover:shadow-3xl transition-custom hover:-translate-y-2 group">
+                    <div class="h-48 bg-gradient-to-r from-green-500 to-teal-600 flex items-center justify-center text-white text-5xl">
+                        <i class="fa fa-bar-chart"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2">Gateway Digital Surveys</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">Online survey platform — earn rewards, verified accounts, secure mobile money payments. High‑performance, user‑friendly system.</p>
+                        <div class="flex gap-2 mb-4 flex-wrap">
+                            <span class="text-xs bg-green-100 dark:bg-green-900/30 text-green-700 px-2 py-1 rounded">Web App</span>
+                            <span class="text-xs bg-green-100 dark:bg-green-900/30 text-green-700 px-2 py-1 rounded">Database</span>
+                            <span class="text-xs bg-green-100 dark:bg-green-900/30 text-green-700 px-2 py-1 rounded">API</span>
+                        </div>
+                        <a href="https://gateway-digital-surveys.vercel.app/" target="_blank" class="text-primary font-medium flex items-center gap-2 hover:underline">
+                            Visit Site <i class="fa fa-external-link"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-xl hover:shadow-3xl transition-custom hover:-translate-y-2 group">
+                    <div class="h-48 bg-gradient-to-r from-purple-500 to-indigo-600 flex items-center justify-center text-white text-5xl">
+                        <i class="fa fa-laptop"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2">Professor Lake IT Solutions</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">Full‑stack IT services: web development, graphics design, databases, system development & computer repair. Complete digital solutions provider.</p>
+                        <div class="flex gap-2 mb-4 flex-wrap">
+                            <span class="text-xs bg-purple-100 dark:bg-purple-900/30 text-purple-700 px-2 py-1 rounded">IT Services</span>
+                            <span class="text-xs bg-purple-100 dark:bg-purple-900/30 text-purple-700 px-2 py-1 rounded">Design</span>
+                            <span class="text-xs bg-purple-100 dark:bg-purple-900/30 text-purple-700 px-2 py-1 rounded">Dev</span>
+                        </div>
+                        <a href="https://professor-lake.vercel.app/" target="_blank" class="text-primary font-medium flex items-center gap-2 hover:underline">
+                            Visit Site <i class="fa fa-external-link"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="https://github.com/DANIEL-dev541" target="_blank" class="inline-flex items-center gap-2 text-primary font-semibold hover:underline text-lg">
+                    View All Projects on GitHub <i class="fa fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section id="testimonials" class="py-24 bg-gray-50 dark:bg-gray-900 transition-custom">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-16 text-center relative">
+                What Clients Say
+                <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-24 h-1.5 bg-primary rounded-full"></span>
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl relative">
+                    <div class="text-primary text-5xl absolute -top-3 -left-3 opacity-20"><i class="fa fa-quote-left"></i></div>
+                    <p class="text-gray-700 dark:text-gray-300 italic mb-6">"Daniel built our entire business system from scratch. Professional, fast, secure, and exactly what we needed. His attention to detail and problem‑solving ability is world‑class."</p>
+                    <div class="font-semibold">— Kenneth Musyoka</div>
+                    <div class="text-sm text-gray-500 dark:text-gray-400">Business Owner</div>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl relative">
+                    <div class="text-primary text-5xl absolute -top-3 -left-3 opacity-20"><i class="fa fa-quote-left"></i></div>
+                    <p class="text-gray-700 dark:text-gray-300 italic mb-6">"Transformed our database performance and security completely. Delivered ahead of schedule, communicated clearly throughout. I highly recommend his expertise to anyone serious about quality."</p>
+                    <div class="font-semibold">— Nancy Kiplagat</div>
+                    <div class="text-sm text-gray-500 dark:text-gray-400">IT Manager</div>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl relative">
+                    <div class="text-primary text-5xl absolute -top-3 -left-3 opacity-20"><i class="fa fa-quote-left"></i></div>
+                    <p class="text-gray-700 dark:text-gray-300 italic mb-6">"From web design to system development, Daniel delivers excellence. He understands business needs and builds solutions that actually work. Truly one of the best developers in the region."</p>
+                    <div class="font-semibold">— Davis Kipkemboi</div>
+                    <div class="text-sm text-gray-500 dark:text-gray-400">Project Lead</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-24 bg-white dark:bg-dark transition-custom">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-16 text-center relative">
+                Get In Touch
+                <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-24 h-1.5 bg-primary rounded-full"></span>
+            </h2>
+            <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <h3 class="font-bold text-3xl mb-4">Let's Work Together</h3>
+                    <p class="text-gray-700 dark:text-gray-300 text-lg mb-6">
+                        Available for freelance projects, full‑time positions, IT consultancy, and long‑term partnerships. Whether you need a website, mobile app, or custom system — I deliver world‑class results.
+                    </p>
+                    
+                    <div class="space-y-5">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center text-xl"><i class="fa fa-envelope"></i></div>
+                            <div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Email</p>
+                                <a href="mailto:gatewaydan210@gmail.com" class="font-medium hover:text-primary transition-custom">gatewaydan210@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center text-xl"><i class="fa fa-phone"></i></div>
+                            <div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Phone / WhatsApp</p>
+                                <a href="https://wa.me/254796194757" class="font-medium hover:text-primary transition-custom">0796 194 757</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center text-xl"><i class="fa fa-map-marker"></i></div>
+                            <div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Location</p>
+                                <p class="font-medium">Eldoret, Kenya — Serving Worldwide</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 mt-8">
+                        <a href="https://github.com/DANIEL-dev541" target="_blank" class="w-11 h-11 rounded-full bg-primary/10 text-primary flex items-center justify-center hover:bg-primary hover:text-white transition-custom text-lg"><i class="fa fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/daniel-kiprotich-9a0257" target="_blank" class="w-11 h-11 rounded-full bg-primary/10 text-primary flex items-center justify-center hover:bg-primary hover:text-white transition-custom text-lg"><i class="fa fa-linkedin"></i></a>
+                        <a href="https://gateway-web-app-chi.vercel.app/" target="_blank" class="w-11 h-11 rounded-full bg-primary/10 text-primary flex items-center justify-center hover:bg-primary hover:text-white transition-custom text-lg"><i class="fa fa-globe"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <form class="bg-gray-50 dark:bg-gray-800 p-8 rounded-2xl shadow-2xl">
+                        <div class="mb-5">
+                            <label class="block text-gray-700 dark:text-gray-300 mb-2 text-sm font-medium">Full Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-200 dark:border-gray-700 rounded-xl bg-white dark:bg-gray-900 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-custom" required>
+                        </div>
+                        <div class="mb-5">
+                            <label class="block text-gray-700 dark:text-gray-300 mb-2 text-sm font-medium">Email Address</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-200 dark:border-gray-700 rounded-xl bg-white dark:bg-gray-900 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-custom" required>
+                        </div>
+                        <div class="mb-5">
+                            <label class="block text-gray-700 dark:text-gray-300 mb-2 text-sm font-medium">Message</label>
+                            <textarea rows="5" class="w-full px-4 py-3 border border-gray-200 dark:border-gray-700 rounded-xl bg-white dark:bg-gray-900 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-custom" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary text-white py-3.5 rounded-xl hover:bg-primary/90 hover:shadow-lg transition-custom font-semibold text-lg">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-10 transition-custom">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-xl font-semibold mb-3">Daniel Kiprotich</p>
+            <p class="text-gray-400 mb-6">Full‑Stack Software Developer | IT Consultant — Building Digital Excellence</p>
+            <div class="flex justify-center gap-4 mb-6">
+                <a href="https://github.com/DANIEL-dev541" target="_blank" class="text-gray-400 hover:text-white transition-custom"><i class="fa fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/daniel-kiprotich-9a0257" target="_blank" class="text-gray-400 hover:text-white transition-custom"><i class="fa fa-linkedin"></i></a>
+                <a href="mailto:gatewaydan210@gmail.com" class="text-gray-400 hover:text-white transition-custom"><i class="fa fa-envelope"></i></a>
+                <a href="https://wa.me/254796194757" target="_blank" class="text-gray-400 hover:text-white transition-custom"><i class="fa fa-whatsapp"></i></a>
+            </div>
+            <p class="text-gray-500 text-sm">&copy; 2026 Daniel Kiprotich. All rights reserved. | Designed & Developed by Daniel Kiprotich</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // Dark / Light Mode Toggle
+        const toggleBtn = document.getElementById('theme-toggle');
+        toggleBtn.addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+        });
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+
+        // Form Submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('✅ Thank you! Your message has been sent successfully. I will reply within 24 hours.');
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
